@@ -1,4 +1,10 @@
 # 목차
+- [실험일지 Convention](#실험일지-convention)
+- [Git Convention](#git-convention)
+	- [Labels](#labels)
+	- [Commit](#commit)
+	- [Issue](#issue)
+	- [PR](#pr)
 ----
 
 ## 실험일지 Convention
