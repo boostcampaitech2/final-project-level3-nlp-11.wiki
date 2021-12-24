@@ -11,7 +11,7 @@
 ### 기술 문서
 - [fast api](https://github.com/boostcampaitech2/final-project-level3-nlp-11/wiki/Fast-API)
 - [big query](https://github.com/boostcampaitech2/final-project-level3-nlp-11/wiki/Big-Query) 
-- [streamlit](https://hackmd.io/2KuVbmpGQvaazYRqfNrkKg)
+- [streamlit](https://github.com/boostcampaitech2/final-project-level3-nlp-11/wiki/Streamlit)
 ### 회의록
 <details>
 <summary> 1주차 </summary>
