@@ -1,5 +1,5 @@
 ### Docs
-- [DB 명세](https://hackmd.io/8GAEY-V6QfW5CT_Pe8uQFw)
+- [DB 명세](https://github.com/boostcampaitech2/final-project-level3-nlp-11/wiki/DB-%EB%AA%85%EC%84%B8)
 - [Ground Rule](https://hackmd.io/3c-SXorcSOyWw1WxKcVLsQ)
 - [폴더 구조](https://hackmd.io/QImyI6_YQzGbi00hwzOkkA)
 - [데이터](https://hackmd.io/Nis1TvmJSeWtH4SeUTFUYw)
