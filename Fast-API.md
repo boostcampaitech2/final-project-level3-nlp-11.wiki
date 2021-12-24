@@ -20,6 +20,9 @@ FastAPI는 Starlette과 Pydantic기반으로 구성된 api 빌드를 위한 웹 
 저희는 비교적 빠르게 배워서 코드를 작성할 수 있는 장점을 가지고 있는 FastAPI를 저희 모델의 inference 결과를 서빙해주는 도구로 선택했습니다.
 
 ## 2. 환경 설정
+서빙에 필요한 패키지를 poetry로 관리합니다. 따라서, 필요한 패키지 설치를 위해 poetry가 설치되어 있어야 합니다.
+자세한 내용은 [여기](https://mycogno.notion.site/BE-5b57a6ac24264fa6b5f43f5bd6e0eed0)를 참고해주세요.
+
 
 ## 3. API documentation
 ### [GET] /get_similar/
