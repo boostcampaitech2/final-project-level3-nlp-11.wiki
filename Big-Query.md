@@ -13,7 +13,7 @@ Big Query는 Google CloudPlatform(GCP)에서 제공하는 데이터 웨어하우
 ## 2. 구조
 ![](https://i.imgur.com/GBpJERK.png)
 
-BigQuery는 GCP project > dataset > table 순의 위계로 관리됩니다. 자세한 DB 명세는 [여기](https://hackmd.io/8GAEY-V6QfW5CT_Pe8uQFw#log_survey_data)를 참고해주세요.
+BigQuery는 GCP project > dataset > table 순의 위계로 관리됩니다. 자세한 DB 명세는 [여기](https://github.com/boostcampaitech2/final-project-level3-nlp-11/wiki/DB-%EB%AA%85%EC%84%B8)를 참고해주세요.
 
 ## 3. 서비스 계정
 BigQuery는 Identity and Access Management(IAM)을 사용하여 액세스 권한이 관리됩니다. IAM이란, GCP에서 사용하는 액세스 권한 관리자입니다. 
