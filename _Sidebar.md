@@ -6,7 +6,7 @@
 - [모델](https://github.com/boostcampaitech2/final-project-level3-nlp-11/wiki/%EB%AA%A8%EB%8D%B8)
 - [tourApi](https://github.com/boostcampaitech2/final-project-level3-nlp-11/wiki/Tour-Api)
 ### 실험일지
-- [실험일지](https://hackmd.io/cNuV3owKTbOsuaG9IMA8fQ)
+- [실험일지](https://github.com/boostcampaitech2/final-project-level3-nlp-11/wiki/%EC%8B%A4%ED%97%98%EC%9D%BC%EC%A7%80)
 ### 기술 문서
 - [fast api](https://github.com/boostcampaitech2/final-project-level3-nlp-11/wiki/Fast-API)
 - [big query](https://github.com/boostcampaitech2/final-project-level3-nlp-11/wiki/Big-Query) 
