@@ -1,18 +1,29 @@
 저기어때?!
 
-## 안녕하세요 저기어때에 오신걸 환영합니다
+### 안녕하세요 저기어때에 오신걸 환영합니다
+
+팀소개
+===
 
 
+
+![](https://i.imgur.com/kvk34Nv.jpg)
+
+| Name | github | contact |
+| -------- | -------- | -------- |
+| 문석암     | [Link](https://github.com/mon823) | mon823@naver.com |
+| 박마루찬 | [Link](https://github.com/MaruchanPark) | shaild098@naver.com |
+| 박아멘 | [Link](https://github.com/AmenPark) | puzzlistpam@gmail.com |
+| 우원진 | [Link](https://github.com/woowonjin) | dndnjswls613@naver.com |
+| 윤영훈 | [Link](https://github.com/wodlxosxos) | wodlxosxos73@gmail.com |
+| 장동건 | [Link](https://github.com/mycogno) | jdg4661@gmail.com |
+| 홍현승 | [Link](https://github.com/Hong-Hyun-Seung) | honghyunseung100@gmail.com |
 
 
 [홈페이지 주소](http://seokam.asuscomm.com:8088/)
 ===
 ![](https://i.imgur.com/SkuzJ97.png)
 
-### 팀소개
-
-
-![](https://i.imgur.com/kvk34Nv.jpg)
 
 회의록
 ===
