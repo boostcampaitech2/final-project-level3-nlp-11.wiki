@@ -7,6 +7,7 @@
 
 [홈페이지 주소](http://seokam.asuscomm.com:8088/)
 ===
+![](https://i.imgur.com/SkuzJ97.png)
 
 ### 팀소개
 
