@@ -10,7 +10,7 @@
 - [실험일지](https://hackmd.io/cNuV3owKTbOsuaG9IMA8fQ)
 ### 기술 문서
 - [fast api](https://github.com/boostcampaitech2/final-project-level3-nlp-11/wiki/Fast-API)
-- [big query](https://hackmd.io/JFMPloOxSzeEeSIG1jp0Dg) 
+- [big query](https://github.com/boostcampaitech2/final-project-level3-nlp-11/wiki/Big-Query) 
 - [streamlit](https://hackmd.io/2KuVbmpGQvaazYRqfNrkKg)
 ### 회의록
 <details>
