@@ -13,9 +13,11 @@
 - [big query](https://github.com/boostcampaitech2/final-project-level3-nlp-11/wiki/Big-Query) 
 - [streamlit](https://github.com/boostcampaitech2/final-project-level3-nlp-11/wiki/Streamlit)
 ### 회의록
+
 <details>
 <summary> 1주차 </summary>
 <p>
+
 - [Day3](https://github.com/ai-esg/our-history/wiki/Week16-Day3)
 - [Day4](https://github.com/ai-esg/our-history/wiki/Week16-Day4)
 - [Day5](https://github.com/ai-esg/our-history/wiki/Week16-Day5)
