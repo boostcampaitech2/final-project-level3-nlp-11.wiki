@@ -1,7 +1,7 @@
 ### Docs
 - [DB 명세](https://github.com/boostcampaitech2/final-project-level3-nlp-11/wiki/DB-%EB%AA%85%EC%84%B8)
 - [Ground Rule](https://github.com/boostcampaitech2/final-project-level3-nlp-11/wiki/Ground-Rule)
-- [폴더 구조](https://hackmd.io/QImyI6_YQzGbi00hwzOkkA)
+- [폴더 구조](https://github.com/boostcampaitech2/final-project-level3-nlp-11/wiki/%ED%8F%B4%EB%8D%94-%EA%B5%AC%EC%A1%B0)
 - [데이터](https://github.com/boostcampaitech2/final-project-level3-nlp-11/wiki/%EB%8D%B0%EC%9D%B4%ED%84%B0)
 - [모델](https://hackmd.io/LDyQkGFfR2Ci9m-aYvaeMg)
 - [Chart](https://hackmd.io/5yHY2Op_SKqZA-FA9_xm7w)
