@@ -9,7 +9,7 @@
 ### 실험일지
 - [실험일지](https://hackmd.io/cNuV3owKTbOsuaG9IMA8fQ)
 ### 기술 문서
-- [fast api](https://hackmd.io/NAk1WyOeRtybDzTNM8kpFw)
+- [fast api](https://github.com/boostcampaitech2/final-project-level3-nlp-11/wiki/Fast-API)
 - [big query](https://hackmd.io/JFMPloOxSzeEeSIG1jp0Dg) 
 - [streamlit](https://hackmd.io/2KuVbmpGQvaazYRqfNrkKg)
 ### 회의록
