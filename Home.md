@@ -18,7 +18,7 @@
 | 홍현승 | [Link](https://github.com/Hong-Hyun-Seung) | honghyunseung100@gmail.com |
 
 
-[홈페이지 주소](http://seokam.asuscomm.com:8088/)
+[홈페이지 주소](http://211.216.245.116:8888/)
 ===
 ![](https://i.imgur.com/SkuzJ97.png)
 
